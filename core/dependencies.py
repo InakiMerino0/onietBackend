@@ -1,0 +1,1 @@
+# Inyección de dependencias (ej. get_current_user)

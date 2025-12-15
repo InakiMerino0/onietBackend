@@ -1,0 +1,1 @@
+# Gestor de conexiones para tiempo real con WebSockets (FastAPI)
